@@ -2,10 +2,9 @@ import { Heart, ArrowUpRight } from "lucide-react"
 import { useState } from "react"
 
 const images = [
-  "./room1.jpg",
+  "./red1.jpeg",
   "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6",
   "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77",
-  "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa",
 ]
 
 export default function ProductCard() {
@@ -13,12 +12,12 @@ export default function ProductCard() {
 
   return (
     <div className="grid grid-cols-3 gap-3 my-10 mx-5">
-        <div className=" bg-[#ffffff16] backdrop-blur-3xl overflow-hidden shadow-sm">
+    <div className=" bg-[#ffffff16] backdrop-blur-3xl overflow-hidden shadow-sm">
       
       {/* Image Area */}
       <div className="relative h-[430px] py-1">
         <img
-          src={images[active]}
+          src={'./red4.jpeg'}
           alt="shoe"
           className="w-full h-full object-cover px-1"
         />
@@ -40,8 +39,8 @@ export default function ProductCard() {
 
       {/* Content */}
       <div className="py-2 px-2 rounded-3xl relative z-10">
-        <h3 className="text-lg font-medium text-white">
-          Eclipse Motion Pro
+        <h3 className="text-xl font-medium text-white tracking-wider">
+          Crimson Cabana
         </h3>
 
         <div className="flex items-center justify-between">
@@ -58,7 +57,7 @@ export default function ProductCard() {
       {/* Image Area */}
       <div className="relative h-[430px] py-1">
         <img
-          src={images[active]}
+          src={'./red7.jpeg'}
           alt="shoe"
           className="w-full h-full object-cover px-1"
         />
@@ -80,8 +79,8 @@ export default function ProductCard() {
 
       {/* Content */}
       <div className="py-2 px-2 rounded-3xl relative z-10">
-        <h3 className="text-lg font-medium text-white">
-          Eclipse Motion Pro
+        <h3 className="text-xl font-medium text-white tracking-wider">
+          Red Atelier
         </h3>
 
         <div className="flex items-center justify-between">
@@ -98,7 +97,7 @@ export default function ProductCard() {
       {/* Image Area */}
       <div className="relative h-[430px] py-1">
         <img
-          src={images[active]}
+          src={'./red10.jpeg'}
           alt="shoe"
           className="w-full h-full object-cover px-1"
         />
@@ -120,8 +119,8 @@ export default function ProductCard() {
 
       {/* Content */}
       <div className="py-2 px-2 rounded-3xl relative z-10">
-        <h3 className="text-lg font-medium text-white">
-          Eclipse Motion Pro
+        <h3 className="text-xl font-medium tracking-wider text-white">
+          Red Velvet
         </h3>
 
         <div className="flex items-center justify-between">

@@ -1,18 +1,18 @@
 const images = [
-  "https://images.unsplash.com/photo-1505691938895-1758d7feb511",
-  "https://images.unsplash.com/photo-1505691723518-36a5ac3b2d5c",
-  "https://images.unsplash.com/photo-1505692794403-35b8f27f1d07",
-  "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
-  "https://images.unsplash.com/photo-1505691938895-1758d7feb511",
-  "https://images.unsplash.com/photo-1505691723518-36a5ac3b2d5c",
-  "https://images.unsplash.com/photo-1505692794403-35b8f27f1d07",
-  "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
-  "https://images.unsplash.com/photo-1505691938895-1758d7feb511",
-  "https://images.unsplash.com/photo-1505691723518-36a5ac3b2d5c",
-  "https://images.unsplash.com/photo-1505692794403-35b8f27f1d07",
-  "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
-  "https://images.unsplash.com/photo-1505691938895-1758d7feb511",
-  "https://images.unsplash.com/photo-1505691723518-36a5ac3b2d5c",
+ "./red1.jpeg",
+ "./red2.jpeg",
+ "./red3.jpeg",
+ "./red4.jpeg",
+ "./red5.jpeg",
+ "./red6.jpeg",
+ "./red7.jpeg",
+ "./red8.jpeg",
+ "./red9.jpeg",
+ "./red10.jpeg",
+ "./red11.jpeg",
+ "./red12.jpeg",
+ "./red13.jpeg",
+ "./red14.jpeg",
 ]
 
 export default function GallerySection() {
@@ -34,7 +34,7 @@ corner of Secret Suites</h1>
                 }`}
               >
                 <img
-                  src={`./room1.jpg`}
+                  src={`${img}`}
                   alt=""
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                 />

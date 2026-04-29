@@ -6,9 +6,9 @@ export default function Hotel() {
     <div className="min-h-[80vh] flex flex-col md:flex-row p-6 gap-10 md:pt-24"
     >
       {/* Left: Image with Booking Card */}
-      <div className="relative flex-1 rounded-3xl overflow-hidden">
+      <div className="relative flex-1 rounded-3xl h-[80vh] overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1600&q=80"
+          src="./red4.jpeg"
           alt="Hotel"
           className="w-full h-full object-cover"
         />
@@ -52,14 +52,14 @@ export default function Hotel() {
         <div className="flex gap-4 mt-auto">
           <div className="w-28 h-28 rounded-xl overflow-hidden">
             <img
-              src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=600&q=80"
+              src="./red5.jpeg"
               alt="Room"
               className="w-full h-full object-cover"
             />
           </div>
           <div className="w-28 h-28 rounded-xl overflow-hidden">
             <img
-              src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1600&q=80"
+              src="./red12.jpeg"
               alt="Sofa"
               className="w-full h-full object-cover"
             />

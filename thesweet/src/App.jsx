@@ -40,9 +40,9 @@ className="relative"
 
         {/* Image */}
         <div className="relative w-full max-w-8xl mt-4 px-6">
-          <div className="rounded-3xl md:h-[80vh] overflow-hidden shadow-md">
+          <div className="rounded-3xl md:h-[80vh] overflow-hidden shadow-md border">
             <img
-              src="https://images.unsplash.com/photo-1596386461350-326ccb383e9f?q=80&w=1713&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              src="./red9.jpeg"
               alt="Dream Stay"
               className="w-full object-cover"
             />
